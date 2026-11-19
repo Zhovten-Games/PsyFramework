@@ -61,7 +61,7 @@ Configurable browser research and scoring prototype.
 
 ## Screening flow cheat sheet
 
-The screening UI routes each locale to its diagnostic edition (RU/JA → ICD-10, EN → ICD-11, UK → DSM-5-TR), scores labels with the
+The screening UI routes each locale to its diagnostic edition (RU/BE/JA → ICD-10, EN → ICD-11, UK → DSM-5-TR), scores labels with the
 weighted two-core-minimum formula, and surfaces guidance (triggers, fears, irritants) for any category that records a “yes”.
 Read the extended walkthrough in [Home](https://github.com/Zhovten-Games/PsyFramework/wiki).
 
@@ -71,28 +71,10 @@ The International Classification of Diseases (ICD) is the global diagnostic stan
 
 ## Project Disclaimer
 
-### English (EN)
 > [!WARNING]
 > This project is created to develop the core of a horror game and is intended for research and entertainment purposes only.  
 > It is not a medical, psychotherapeutic, or diagnostic tool.
-
-### Русский (RU)
-> [!WARNING]
-> Этот проект создан для разработки ядра хоррор-игры и носит исключительно исследовательско-развлекательный характер.  
-> Он не является медицинским, психотерапевтическим или диагностическим инструментом.
-
-### Українська (UK)
-> [!WARNING]
-> Цей проєкт створено для розробки ядра горор-гри і має виключно дослідницько-розважальний характер.  
-> Він не є медичним, психотерапевтичним чи діагностичним інструментом.
-
-### 日本語 (JA)
-> [!WARNING]
-> 本プロジェクトはホラーゲームのコア開発を目的としており、研究および娯楽のみを目的としています。  
-> 医療、心理療法、または診断のためのツールではありません。
-
-<details open>
-<summary>English Version</summary>
+> Russian and Belarusian select the same ICD-10 model in this application. Locale routing is a project configuration; it does not establish clinical practice or national diagnostic requirements.
 
 ## Getting Started
 
@@ -113,7 +95,7 @@ The International Classification of Diseases (ICD) is the global diagnostic stan
 
 This screening app provides switchable diagnostic methodologies:
 
-- **ICD-10** – Russian and Japanese locales share the ICD-10 configuration (`config/methodologies/icd10Config.js`).
+- **ICD-10** – Russian, Belarusian and Japanese locales use the same ICD-10 model. The Belarusian text adapter (`config/methodologies/icd10BeConfig.js`) preserves the original IDs, criteria and scoring rules.
 - **ICD-11** – English locale loads the ICD-11-specific question and label set (`icd11Config.js`).
 - **DSM-5-TR** – Ukrainian locale uses the DSM-5-TR configuration (`dsm5trConfig.js`).
 
@@ -132,7 +114,6 @@ Our refined development **Ideals** keep the experience maintainable and clinical
 - **Transparent Diagnostics**: When adding thresholds or multipliers, document them in the wiki and surface the calculations in result cards.
 - **No Side Effects in Config**: Configuration modules export plain data objects; avoid performing I/O or DOM work during import.
 
-</details>
 
 ## Verification
 
