@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "status": "candidate",
+  "sourceBaseCommit": "458238d9dadb04ce480438d1f41b42f117e57091",
+  "translator": "OpenAI Codex (machine-assisted translation)",
+  "reviewer": null,
+  "lastSubstantiveReview": null,
+  "documents": [
+    {
+      "translation": "governance/locales/uk/PROFILE.md",
+      "source": "governance/PROFILE.md",
+      "sourceSha256": "504a9d0d5923712dc77e725c74ad79ef5ccf4ea47f2076418a9845853308e4ab",
+      "translationSha256": "b1f21a7af234f08073edb45e005f4cdb788c72145c7d15f0fe0601eb7d44b582"
+    },
+    {
+      "translation": "governance/locales/uk/legislation/ECOSYSTEM.md",
+      "source": "governance/legislation/ECOSYSTEM.md",
+      "sourceSha256": "74e5141bc8a6143ac6a1df96e987f4af56ca9bac7311c4a30784b339af6d3de0",
+      "translationSha256": "0764c97280a9ebf4dc5ed35a411f3500009a143f478241db1f4153df2ed13e22"
+    },
+    {
+      "translation": "governance/locales/uk/LICENSE.md",
+      "source": "governance/LICENSE.md",
+      "sourceSha256": "674b09586e4a067cfac723cb2ec15b651336cb9cb8dec18cb02c41bfe8b9c3bf",
+      "translationSha256": "050b6cffb51cf42f4dab6e4f7251a14bbc81d9b80078f1b4afb67961af2d784c"
+    },
+    {
+      "translation": "governance/locales/uk/LICENSE-MIT.md",
+      "source": "LICENSE",
+      "sourceSha256": "5d00755b65ba769034dbf47e791d7bc532214c225bd018cedd69c82869f2614d",
+      "translationSha256": "20f1bbe824854c218c0e6f6d3f7483dd9909ed634e4a0cb75030924cf489c974"
+    }
+  ]
+}

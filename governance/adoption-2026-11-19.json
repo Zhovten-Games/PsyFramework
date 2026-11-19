@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "authority": "Sam Starling",
+  "basis": "owner-instruction-2026-11-19",
+  "date": "2026-11-19",
+  "decision": "governance/decisions/2026-11-19-source-references.md",
+  "previousAdoption": "governance/adoption-2026-11-10.json",
+  "documents": {
+    "governance/PROFILE.md": "504a9d0d5923712dc77e725c74ad79ef5ccf4ea47f2076418a9845853308e4ab",
+    "governance/legislation/ECOSYSTEM.md": "74e5141bc8a6143ac6a1df96e987f4af56ca9bac7311c4a30784b339af6d3de0",
+    "governance/ecosystem.json": "3359d126dcd7128b685362fe0a57c1290facc3ef4294c52dfb70a80c6e5dc0cd",
+    "governance/decisions/2026-11-07-adoption.md": "2a9a366fed4a79e4ddc31a454ec70988b54252cc15ed2dc21a5d753353963133",
+    "governance/LICENSE.md": "674b09586e4a067cfac723cb2ec15b651336cb9cb8dec18cb02c41bfe8b9c3bf",
+    "governance/decisions/2026-11-10-editorial-profile.md": "06ea987b4748b360a73fc49a15ba4030650dc276d77b100c6f9df02f13b7a3b3",
+    "governance/SOURCES.json": "34f15bf374908f9510112b1998e85a43d7c2bb2332a2c8bfbc0107e6983c82c4",
+    "governance/decisions/2026-11-19-source-references.md": "e98ef018ab15728085cfcde1b839798420df506c91258a6a80825b550dc38c72",
+    ".gitmodules": "587dcc670109fdd34c40927d954b9fd92fb3492c4de362b70d3c786d5112efd3"
+  },
+  "verificationControls": [
+    {
+      "path": "tools/warden.mjs",
+      "before": "eda98145193f2d1c8760efe3f1dceb6ab3cfcab6d0b0508bbf44f0f0de7a6789",
+      "after": "2cf72d67bd26e2a89ae16fa66837b4bb1112e838e90a6aca725d7ccc760b8962"
+    },
+    {
+      "path": ".github/workflows/warden.yml",
+      "before": "ee4a97ffe99bb7e3c662cf9c655078cc8c4dab998f05ddc67941bb399c264773",
+      "after": "ee4a97ffe99bb7e3c662cf9c655078cc8c4dab998f05ddc67941bb399c264773"
+    }
+  ]
+}
